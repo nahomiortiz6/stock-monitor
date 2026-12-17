@@ -29,8 +29,8 @@
       "last_severity": 1.010601534582799
     },
     "AVGO_return_5d": {
-      "last_alert_ts": "2026-11-12T20:39:51.653198+00:00",
-      "last_severity": 2.0558485596858
+      "last_alert_ts": "2026-12-17T18:13:34.230724+00:00",
+      "last_severity": 1.5406556965353646
     },
     "MSFT_return_5d": {
       "last_alert_ts": "2026-08-05T14:55:10.095654+00:00",
@@ -53,8 +53,8 @@
       "last_severity": 1.219507037776151
     },
     "SOXX_return_5d": {
-      "last_alert_ts": "2026-11-12T20:39:51.653179+00:00",
-      "last_severity": 1.2573720715338754
+      "last_alert_ts": "2026-12-17T18:13:34.230715+00:00",
+      "last_severity": 1.0193242674950787
     },
     "MU_return_5d": {
       "last_alert_ts": "2026-12-03T15:38:18.660186+00:00",
@@ -137,8 +137,8 @@
       "last_severity": 1.0211247210843108
     },
     "AMD_return_5d": {
-      "last_alert_ts": "2026-11-12T20:39:51.653193+00:00",
-      "last_severity": 2.5425761196554135
+      "last_alert_ts": "2026-12-17T18:13:34.230720+00:00",
+      "last_severity": 1.2187966518369626
     },
     "VWO_return_1d": {
       "last_alert_ts": "2026-11-05T20:28:54.134744+00:00",
@@ -149,8 +149,8 @@
       "last_severity": 1.4109742791025515
     },
     "VOO_return_1d": {
-      "last_alert_ts": "2026-11-05T20:28:54.134731+00:00",
-      "last_severity": 1.986087851944525
+      "last_alert_ts": "2026-12-17T18:13:34.230706+00:00",
+      "last_severity": 1.0736625030927613
     },
     "NVO_return_1d": {
       "last_alert_ts": "2026-11-05T20:28:54.134793+00:00",
@@ -213,8 +213,8 @@
       "last_severity": 1.626926723470163
     },
     "NVDA_return_1d": {
-      "last_alert_ts": "2026-10-30T18:26:29.405013+00:00",
-      "last_severity": 1.21539821408795
+      "last_alert_ts": "2026-12-17T18:13:34.230730+00:00",
+      "last_severity": 1.083553709318706
     },
     "TSM_return_1d": {
       "last_alert_ts": "2026-10-30T18:26:29.405020+00:00",
@@ -251,182 +251,186 @@
     "MU_rsi": {
       "last_alert_ts": "2026-11-20T20:56:34.880558+00:00",
       "last_severity": 1.0305508568210429
+    },
+    "CSCO_rsi": {
+      "last_alert_ts": "2026-12-17T18:13:34.230733+00:00",
+      "last_severity": 1.0578912639818148
     }
   },
   "fundamentals_cache": {
     "AAPL": {
       "data": {
-        "pe_ratio": 38.377506,
+        "pe_ratio": 36.727173,
         "roe": 1.42257,
         "profit_margin": 0.27604,
         "debt_to_equity": 84.286,
-        "ev_to_ebitda": 29.961
+        "ev_to_ebitda": 27.895
       },
-      "cached_at": "2026-12-03T15:38:15.380042+00:00"
+      "cached_at": "2026-12-17T18:13:30.310314+00:00"
     },
     "ABNB": {
       "data": {
-        "pe_ratio": 32.753624,
+        "pe_ratio": 34.238274,
         "roe": 0.35788,
         "profit_margin": 0.23017,
         "debt_to_equity": 27.008,
-        "ev_to_ebitda": 31.191
+        "ev_to_ebitda": 30.797
       },
-      "cached_at": "2026-12-03T15:38:15.620301+00:00"
+      "cached_at": "2026-12-17T18:13:30.534834+00:00"
     },
     "ADBE": {
       "data": {
-        "pe_ratio": 12.114461,
-        "roe": 0.61902,
-        "profit_margin": 0.28048,
-        "debt_to_equity": 57.693,
-        "ev_to_ebitda": 8.86
+        "pe_ratio": 11.083743,
+        "roe": 0.61327,
+        "profit_margin": 0.27374,
+        "debt_to_equity": 53.803,
+        "ev_to_ebitda": 7.692
       },
-      "cached_at": "2026-12-03T15:38:15.876810+00:00"
+      "cached_at": "2026-12-17T18:13:30.775839+00:00"
     },
     "AMD": {
       "data": {
-        "pe_ratio": 101.64744,
+        "pe_ratio": 106.713684,
         "roe": 0.1196,
         "profit_margin": 0.16769,
         "debt_to_equity": 13.469,
-        "ev_to_ebitda": 66.785
+        "ev_to_ebitda": 66.299
       },
-      "cached_at": "2026-12-03T15:38:16.125563+00:00"
+      "cached_at": "2026-12-17T18:13:31.072353+00:00"
     },
     "AMZN": {
       "data": {
-        "pe_ratio": 20.802748,
+        "pe_ratio": 21.003233,
         "roe": 0.27416,
         "profit_margin": 0.16900998,
         "debt_to_equity": 49.681,
-        "ev_to_ebitda": 16.486
+        "ev_to_ebitda": 15.769
       },
-      "cached_at": "2026-12-03T15:38:16.305650+00:00"
+      "cached_at": "2026-12-17T18:13:31.333794+00:00"
     },
     "AVGO": {
       "data": {
-        "pe_ratio": 41.07879,
-        "roe": 0.44245,
-        "profit_margin": 0.42944,
-        "debt_to_equity": 59.604,
-        "ev_to_ebitda": 31.768
+        "pe_ratio": 41.052353,
+        "roe": 0.46925,
+        "profit_margin": 0.42679,
+        "debt_to_equity": 50.87,
+        "ev_to_ebitda": 27.43
       },
-      "cached_at": "2026-12-03T15:38:16.491679+00:00"
+      "cached_at": "2026-12-17T18:13:31.560826+00:00"
     },
     "MELI": {
       "data": {
-        "pe_ratio": 39.818405,
+        "pe_ratio": 38.55946,
         "roe": 0.26217,
         "profit_margin": 0.049060002,
         "debt_to_equity": 197.366,
-        "ev_to_ebitda": 21.835
+        "ev_to_ebitda": 20.475
       },
-      "cached_at": "2026-12-03T15:38:16.685091+00:00"
+      "cached_at": "2026-12-17T18:13:31.814325+00:00"
     },
     "MSFT": {
       "data": {
-        "pe_ratio": 24.364563,
+        "pe_ratio": 23.027662,
         "roe": 0.34221,
         "profit_margin": 0.41169998,
         "debt_to_equity": 28.465,
-        "ev_to_ebitda": 17.542
+        "ev_to_ebitda": 15.584
       },
-      "cached_at": "2026-12-03T15:38:16.849738+00:00"
+      "cached_at": "2026-12-17T18:13:32.037428+00:00"
     },
     "MU": {
       "data": {
-        "pe_ratio": 10.093367,
+        "pe_ratio": 11.255886,
         "roe": 0.8826,
         "profit_margin": 0.63796,
         "debt_to_equity": 3.743,
-        "ev_to_ebitda": 7.128
+        "ev_to_ebitda": 7.983
       },
-      "cached_at": "2026-12-03T15:38:17.062667+00:00"
+      "cached_at": "2026-12-17T18:13:32.275768+00:00"
     },
     "NU": {
       "data": {
-        "pe_ratio": 15.204124,
+        "pe_ratio": 15.98125,
         "roe": 0.31479,
         "profit_margin": 0.43014,
         "debt_to_equity": null,
         "ev_to_ebitda": null
       },
-      "cached_at": "2026-12-03T15:38:17.241285+00:00"
+      "cached_at": "2026-12-17T18:13:32.497416+00:00"
     },
     "NVDA": {
       "data": {
-        "pe_ratio": 15.893125,
+        "pe_ratio": 14.738452,
         "roe": 1.17364,
         "profit_margin": 0.62535,
-        "debt_to_equity": 14.306,
-        "ev_to_ebitda": 14.789
+        "debt_to_equity": 14.517,
+        "ev_to_ebitda": 12.006
       },
-      "cached_at": "2026-12-03T15:38:17.438907+00:00"
+      "cached_at": "2026-12-17T18:13:32.792250+00:00"
     },
     "TSLA": {
       "data": {
-        "pe_ratio": 466.14725,
+        "pe_ratio": 418.40012,
         "roe": 0.03844,
         "profit_margin": 0.031070001,
         "debt_to_equity": 18.295,
-        "ev_to_ebitda": 161.312
+        "ev_to_ebitda": 137.726
       },
-      "cached_at": "2026-12-03T15:38:17.592727+00:00"
+      "cached_at": "2026-12-17T18:13:33.018417+00:00"
     },
     "MA": {
       "data": {
-        "pe_ratio": 34.61983,
+        "pe_ratio": 33.760334,
         "roe": 2.31366,
         "profit_margin": 0.46732,
         "debt_to_equity": 355.163,
-        "ev_to_ebitda": 26.013
+        "ev_to_ebitda": 24.895
       },
-      "cached_at": "2026-12-03T15:38:17.743499+00:00"
+      "cached_at": "2026-12-17T18:13:33.253679+00:00"
     },
     "TSM": {
       "data": {
-        "pe_ratio": 24.310432,
+        "pe_ratio": 22.993843,
         "roe": 0.4186,
         "profit_margin": 0.51116,
         "debt_to_equity": 15.188,
-        "ev_to_ebitda": 3.465
+        "ev_to_ebitda": 3.036
       },
-      "cached_at": "2026-12-03T15:38:17.961492+00:00"
+      "cached_at": "2026-12-17T18:13:33.483939+00:00"
     },
     "GOOGL": {
       "data": {
-        "pe_ratio": 15.138904,
+        "pe_ratio": 14.525849,
         "roe": 0.44286,
         "profit_margin": 0.50031,
         "debt_to_equity": 22.187,
-        "ev_to_ebitda": 18.805
+        "ev_to_ebitda": 17.106
       },
-      "cached_at": "2026-12-03T15:38:18.176039+00:00"
+      "cached_at": "2026-12-17T18:13:33.769810+00:00"
     },
     "CSCO": {
       "data": {
-        "pe_ratio": 28.851065,
+        "pe_ratio": 33.164894,
         "roe": 0.3038,
         "profit_margin": 0.22341,
         "debt_to_equity": 60.965,
-        "ev_to_ebitda": 20.075
+        "ev_to_ebitda": 23.638
       },
-      "cached_at": "2026-12-03T15:38:18.439276+00:00"
+      "cached_at": "2026-12-17T18:13:33.997938+00:00"
     },
     "NVO": {
       "data": {
-        "pe_ratio": 10.602273,
+        "pe_ratio": 10.149367,
         "roe": 0.58384,
         "profit_margin": 0.33921,
         "debt_to_equity": 61.744,
-        "ev_to_ebitda": 1.486
+        "ev_to_ebitda": 1.447
       },
-      "cached_at": "2026-12-03T15:38:18.660076+00:00"
+      "cached_at": "2026-12-17T18:13:34.230593+00:00"
     }
   },
   "llm_calls": {
     "month": "2026-12",
-    "count": 3
+    "count": 9
   }
 }
