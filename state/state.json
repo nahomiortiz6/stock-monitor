@@ -253,8 +253,12 @@
       "last_severity": 1.0305508568210429
     },
     "CSCO_rsi": {
-      "last_alert_ts": "2026-12-29T20:38:34.087992+00:00",
-      "last_severity": 1.2139258369811798
+      "last_alert_ts": "2026-12-31T20:25:19.443040+00:00",
+      "last_severity": 1.0458424827212474
+    },
+    "ITB_rsi": {
+      "last_alert_ts": "2026-12-31T20:25:19.443029+00:00",
+      "last_severity": 1.0413272135548348
     }
   },
   "fundamentals_cache": {
@@ -431,6 +435,6 @@
   },
   "llm_calls": {
     "month": "2026-12",
-    "count": 20
+    "count": 22
   }
 }
